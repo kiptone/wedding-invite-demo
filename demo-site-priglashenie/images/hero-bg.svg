@@ -1,16 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
-  <defs>
-    <linearGradient id="sky" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#3d4a5c"/>
-      <stop offset="50%" style="stop-color:#6b5b73"/>
-      <stop offset="100%" style="stop-color:#8b7355"/>
-    </linearGradient>
-    <linearGradient id="light" x1="50%" y1="0%" x2="50%" y2="100%">
-      <stop offset="0%" style="stop-color:#fff;stop-opacity:0.15"/>
-      <stop offset="100%" style="stop-color:#fff;stop-opacity:0"/>
-    </linearGradient>
-  </defs>
-  <rect width="1920" height="1080" fill="url(#sky)"/>
-  <ellipse cx="960" cy="200" rx="900" ry="380" fill="url(#light)"/>
-  <text x="960" y="520" text-anchor="middle" fill="rgba(255,255,255,0.25)" font-family="Georgia, serif" font-size="42" letter-spacing="0.3em"> $  "  $"</text>
-</svg>
